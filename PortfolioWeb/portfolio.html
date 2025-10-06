@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO WEBSITE</title>
+    <link rel="stylesheet" href="portfolio.css" class="css">
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+         <nav>
+    <img src="images/logo.png" class="logo">
+    <i class="fa-solid fa-bars" id="menu-open" onclick="showmenu()"></i>
+    <ul id="nav-menu">
+        <li><a href="#header">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <i class="fa-solid fa-xmark" id="menu-close" onclick="closemenu()"></i>
+    </ul>
+</nav>
+
+            <div class="header-text">
+                <p>Web Developer</p>
+                <h1>Hi, I'm <span>Adarsh</span> <br> Singh From Delhi</h1>
+            </div>
+        </div>
+    </div>
+    <!--  ------------------About------------ -->
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p class="text">Hi, My name is Adarsh Singh, a Delhi-based Front-End-Developer with a passion for
+                        crafting engaging digital experiences. I'm a Software Engineer student at Delhi Technogical
+                        University, where I'm honing my skills to excel in the tech industry. </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                        <p class="tab-links" onclick="opentab('interest')">Interest</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing Web Interfaces</li>
+                            <li><span>Web Developer</span><br>A Front-End-Developer</li>
+                            <li><span>C & Javacript Language</span><br>Skilled in C and Javascript Language</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Class 10th</span><br>Passed with 87% in CBSE Boards</li>
+                            <li><span>Class 12th</span><br>Passes with 86% in CBSE Boards</li>
+                            <li><span>B-TECH</span><br>Undergraduate in Engineering</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="interest">
+                        <ul>
+                            <li><span>Cricket</span><br>A passinate Cricket Fan</li>
+                            <li><span>Coding</span><br>Enthusiastic in Coding Projects</li>
+                            <li><span>Space Exploration</span><br>History of Space</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ------------------Skills---------------------- -->
+    <div id="skills">
+        <div class="container">
+            <h1 class="sub-title">My Skills</h1>
+            <div class="skills-lists">
+                <div>
+                    <i class="fa-brands fa-html5" style="color:orangered;"></i>
+                    <h2>HTML</h2>
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ducimus sit ratione tenetur ad
+                        quam, aliquam repudiandae excepturi suscipit praesentium?</P>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-css" style="color: #6a74e7;"></i>
+                    <h2>CSS</h2>
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ducimus sit ratione tenetur ad
+                        quam, aliquam repudiandae excepturi suscipit praesentium?</P>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-js" style="color: rgb(187, 187, 97);"></i>
+                    <h2>Javascript</h2>
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ducimus sit ratione tenetur ad
+                        quam, aliquam repudiandae excepturi suscipit praesentium?</P>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------------my projects-------------- -->
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-lists">
+                <div class="work">
+                    <img src="images/work-1.png">
+                    <div class="layer">
+                        <h3>BMI Calculator</h3>
+                        <p>This Calculator tells you whether you are healthy, underweight or overweight.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png">
+                    <div class="layer">
+                        <h3>Password Generator</h3>
+                        <p>This will generate you a new and unique password including an uppercase, a lowercase, number
+                            and special symbols.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png">
+                    <div class="layer">
+                        <h3>ToDo Lists</h3>
+                        <p>This will store your every ToDo works and you can mark as complete and remove it when you
+                            want.</p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+
+    </div>
+
+
+    <!-- -------------------contact----------- -->
+
+    <div id="contact">
+        <div class="container"></div>
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i> adarshsingh79792@gmail.com</p>
+                <p><i class="fa-solid fa-phone-volume"></i> 9354823599</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    <a href=""><i class="fa-brands fa-github"></i></a>
+                </div>
+                <a href="images/my-cv.pdf" download="" class="btn2">Download CV</a>
+
+            </div>
+            <div class="contact-right">
+                <form>
+
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn3">Submit</button>
+                </form>
+
+            </div>
+        </div>
+        <div class="copy-right">
+            <p>Copyright @adarsh made by Adarsh Singh</p>
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="portfolio.js"></script>
+    <script src="https://kit.fontawesome.com/d082adf27b.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html>

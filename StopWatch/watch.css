@@ -1,0 +1,57 @@
+body {
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("https://thumbs.dreamstime.com/b/sprinter-taking-off-starting-block-running-track-rear-view-athlete-starting-his-sprint-all-weather-running-104501444.jpg?w=992") 
+              no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  width: 60%;
+  height: 250px;
+  background-color: #fff;
+  border: 1px solid black;
+  border-radius: 10px;
+  box-shadow: 1px 2px 9px rgba(0, 0, 0, 0.3);
+  padding: 5px;
+}
+
+#timer {
+  font-size: 60px;
+  padding: 30px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button i {
+  font-size: 2rem;
+  padding: 10px;
+  color: #fff;
+  width: 50px;
+}
+
+#play {
+  background-color: green;
+}
+
+#pause {
+  background-color: orange;
+}
+
+#reset {
+  background-color: rgb(209, 38, 38);
+}

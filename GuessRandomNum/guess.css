@@ -1,0 +1,82 @@
+/* guess.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wrapper {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  color: #ffdd57;
+}
+
+p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  color: #f0f0f0;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input[type="number"] {
+  padding: 10px;
+  width: 60%;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-right: 10px;
+  margin-bottom: 14px;
+}
+
+input[type="submit"] {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #ffdd57;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #ffd633;
+}
+
+.resultsParas {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.resultsParas p {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.lowOrHigh {
+  font-size: 1.2rem;
+  font-weight: bold;
+}

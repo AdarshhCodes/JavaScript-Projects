@@ -1,0 +1,39 @@
+.heading {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 8px;
+    width: fit-content;
+    margin: auto;
+    color: rgb(218, 198, 198) ;
+    background-color: #2b4d53;
+
+}
+#stop {
+    padding: 3px;
+    border: 1px solid black;
+    border-radius: 5px;
+
+}
+#start {
+    padding: 3px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-right: 10px;
+
+
+}
+#start:hover{
+    color: rgb(255, 255, 255);
+    background-color: #4a1414;
+     box-shadow: 1px 2px 3px 4px rgb(155, 148, 160);
+}
+#stop:hover{
+    color: rgb(255, 255, 255);
+    background-color: #4a1414;
+    box-shadow: 1px 2px 3px 4px rgb(155, 148, 160);
+}
+
+

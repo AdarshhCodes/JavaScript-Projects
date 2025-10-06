@@ -1,0 +1,69 @@
+/* Reset some basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #4a7531, #12250e);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Card-like border box */
+.border {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Header */
+.header h1 {
+  font-size: 2.5rem;
+  color: #9e2626;
+  margin-bottom: 30px;
+}
+
+/* Quote text */
+.text-area #quote {
+  font-size: 1.4rem;
+  font-style: italic;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.text-area #author {
+  font-size: 1.1rem;
+  color: #f20000;
+  margin-bottom: 25px;
+}
+
+/* Button styling */
+.button button {
+  padding: 10px 25px;
+  font-size: 1rem;
+  background-color: #1f3958;
+  color: #fffbfb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button button:hover {
+  background-color: #056cea;
+}

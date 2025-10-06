@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    align-items: center;
+    background : url("https://cdn.pixabay.com/photo/2014/09/05/18/32/old-books-436498_1280.jpg") no-repeat center center/ cover;
+}
+
+
+.container{
+    height :400px;
+    width:550px;
+}
+.header{
+    font-size: 20px;
+    color: white;
+    background: #063b2f;
+    border: 6px;
+    border-radius: 70px;
+     box-shadow: 10px;
+     padding: 8px;
+     margin : 5px auto;
+
+} 
+.main-content {
+    margin: 2px;
+    font-size: 30px;
+    border: 2px rgb(236, 236, 236) solid;
+    padding: 2px;
+    background: #ffffff;
+    height: 300px;
+    width: 100%;
+    padding : 50px 40px;
+    border-radius: 13px;
+    box-shadow: 0 0 10px;
+
+    
+}
+
+.main-content .text-area {
+    line-height: 1.4;
+    font-size: 1.5rem;
+
+}
+
+.main-content .person{
+    font-size: 2rem;
+    color: rgb(208, 20, 77);
+    margin-top: 19px;
+
+}
+#new-quote {
+    color: rgb(255, 255, 255);
+    background: #342b2b;
+    border: 1px solid black;
+    padding: 4px;
+    margin-top: 20px;
+    border-radius: 4px;
+
+
+}
+#new-quote:hover{
+    background: #f7f8ff;
+    color: #eb0808;
+
+}
